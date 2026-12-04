@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyListState
 import androidx.compose.foundation.lazy.rememberLazyListState
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.TopAppBarDefaults
@@ -116,7 +115,6 @@ import kotlin.math.max
 /**
  * Top level composable for the generator screen.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Suppress("LongMethod")
 @Composable
 fun GeneratorScreen(
@@ -309,7 +307,6 @@ fun GeneratorScreen(
 
 //region Top App Bar Composables
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun DefaultAppBar(
     scrollBehavior: TopAppBarScrollBehavior,
@@ -334,7 +331,6 @@ private fun DefaultAppBar(
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ModalAppBar(
     generatorMode: GeneratorMode.Modal,

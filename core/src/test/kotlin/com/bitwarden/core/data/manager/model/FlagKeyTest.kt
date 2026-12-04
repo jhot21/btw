@@ -49,6 +49,10 @@ class FlagKeyTest {
             "fedramp-gov-region",
         )
         assertEquals(
+            FlagKey.Vfo1Foundation.keyName,
+            "vfo1-foundation",
+        )
+        assertEquals(
             FlagKey.SendControls.keyName,
             "pm-31885-send-controls",
         )
@@ -69,8 +73,16 @@ class FlagKeyTest {
             "pm-27060-password-prelogin-from-sdk",
         )
         assertEquals(
+            FlagKey.SdkCipherOperations.keyName,
+            "pm-44389-mobile-sdk-cipher-operations",
+        )
+        assertEquals(
             FlagKey.UpdatedOnboardingFlow.keyName,
             "pm-44455-account-setup-onboarding-on-sign-in",
+        )
+        assertEquals(
+            FlagKey.AutofillOffBanner.keyName,
+            "pm-42672-autofill-off-banner",
         )
     }
 
@@ -88,12 +100,15 @@ class FlagKeyTest {
                 FlagKey.FillAssistTargetingRules,
                 FlagKey.ManageDevices,
                 FlagKey.FedRamp,
+                FlagKey.Vfo1Foundation,
                 FlagKey.SendControls,
                 FlagKey.SendControlsExistingSends,
                 FlagKey.IdentityAutofill,
                 FlagKey.SdkPinUnlock,
                 FlagKey.SdkPreLogin,
+                FlagKey.SdkCipherOperations,
                 FlagKey.UpdatedOnboardingFlow,
+                FlagKey.AutofillOffBanner,
             ).all {
                 !it.defaultValue
             },
