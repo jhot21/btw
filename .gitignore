@@ -50,3 +50,6 @@ duplicates.txt
 
 # Local specs and plans (never committed)
 docs/superpowers/
+
+# Temporary public suffix file used to update our local xml file
+/scripts/public_suffix_list.dat
